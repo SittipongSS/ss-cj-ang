@@ -1,0 +1,10 @@
+# ป้องกันไฟล์ที่ไม่ควรขึ้น production
+.env
+.env.*
+node_modules
+dist
+*.sql
+tmp_*
+*.log
+.vscode
+.idea
